@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Moved to lukefloden.github.io</title>
+  <link rel="canonical" href="https://lukefloden.github.io/">
+  <meta http-equiv="refresh" content="0; url=https://lukefloden.github.io/">
+</head>
+<body>
+  <p>This site moved to <a id="redirect-link" href="https://lukefloden.github.io/">https://lukefloden.github.io/</a>.</p>
+  <script>
+    (function () {
+      var dest = "https://lukefloden.github.io" + location.pathname + location.search + location.hash;
+      var canonical = document.querySelector('link[rel="canonical"]');
+      if (canonical) canonical.href = dest;
+      var meta = document.querySelector('meta[http-equiv="refresh"]');
+      if (meta) meta.setAttribute("content", "0; url=" + dest);
+      var link = document.getElementById("redirect-link");
+      if (link) {
+        link.href = dest;
+        link.textContent = dest;
+      }
+      location.replace(dest);
+    })();
+  </script>
+</body>
+</html>
